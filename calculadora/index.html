@@ -11,21 +11,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/x-icon" href="LOGO-AULED.ico">
     <title>Calculadora de Ahorro | Auled Charger Design</title>
-    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- FontAwesome Icons & Lucide Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://unpkg.com/lucide@latest"></script>
-    <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <!-- Línea del Favicon (.png) -->
     <link rel="icon" type="image/png" href="logoauled.png">
     
     <title>Auled Charger Design</title>
@@ -83,7 +78,6 @@
             font-family: 'Inter', sans-serif;
         }
 
-        /* Glassmorphism Card Style */
         .gold-glass-card {
             background: rgba(29, 29, 29, 0.85);
             backdrop-filter: blur(12px);
@@ -100,7 +94,6 @@
             text-shadow: 0 0 18px rgba(227, 168, 39, 0.6);
         }
 
-        /* Custom Range Sliders in Gold (#E3A827) */
         input[type=range] {
             -webkit-appearance: none;
             background: transparent;
@@ -135,19 +128,15 @@
 </head>
 <body class="relative min-h-screen selection:bg-gold selection:text-black flex flex-col justify-between font-sans">
 
-    <!-- Background Dynamic Particle Mesh Canvas -->
     <canvas id="canvas-matrix" class="fixed inset-0 pointer-events-none z-0 opacity-40"></canvas>
 
-   <!-- Header con logos a los extremos, menú centrado y efecto Blur translúcido -->
     <header class="fixed top-0 left-0 w-full z-50 bg-darkBg/80 backdrop-blur-md border-b border-gold/20 px-4 lg:px-8 py-3.5 transition-all">
         <div class="max-w-7xl mx-auto flex justify-between items-center gap-2">
             
-            <!-- Logo Izquierdo: logoargieder.png -->
             <a href="https://argieder.es/" class="flex items-center shrink-0 group">
                 <img src="logoargieder.png" alt="Argieder Logo" class="h-8 md:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
             </a>
 
-            <!-- Menú de Navegación Central (Solo visible en PC) -->
             <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-slate-300">
     <a href="https://argieder.es/" class="hover:text-gold transition-colors py-1">Inicio</a>
     <a href="https://argieder.es/#factura" class="hover:text-gold transition-colors py-1">Ahorra en tu factura</a>
@@ -156,27 +145,23 @@
     <a href="https://argieder.es/#contacto" class="hover:text-gold transition-colors py-1">Contacto</a>
 </nav>
                 
-                <!-- Botón Verde visible en PC -->
 <a href="https://argieder.es/calculadora/" class="hidden md:inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-400 text-xs font-bold uppercase tracking-wider hover:bg-emerald-500/20 hover:border-emerald-400 hover:shadow-[0_0_28px_rgba(52,211,153,0.3)] transition-all duration-300 whitespace-nowrap">
     <i class="fa-solid fa-euro-sign text-emerald-400 text-xs"></i>
     <span>CALCULA TU AHORRO CON AULED</span>
 </a>
             </nav>
 
-            <!-- Botón Verde visible SOLO en Celular -->
             <a href="https://argieder.es/calculadora/" class="md:hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-400 text-[11px] font-bold uppercase tracking-wider whitespace-nowrap shrink-0">
                 <i class="fa-solid fa-euro-sign text-emerald-400 text-[10px]"></i>
                 <span>ahorra con auled</span>
             </a>
 
-            <!-- Logo Derecho: logoauled.png -->
             <a href="https://argieder.es/auledchargerdesign/" class="flex items-center shrink-0 group">
                 <img src="logoauled.png" alt="Auled Logo" class="h-8 md:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
             </a>
 
         </div>
 
-        <!-- Menú Móvil Secundario -->
         <div class="md:hidden flex justify-center items-center gap-4 pt-3 border-t border-white/5 mt-2 text-xs font-medium text-slate-300 overflow-x-auto whitespace-nowrap">
             <a href="https://argieder.es/" class="hover:text-gold">Inicio</a>
             <a href="https://argieder.es/#factura" class="hover:text-gold">Factura</a>
@@ -187,10 +172,8 @@
     </header>
 
 
-    <!-- Main Content -->
     <main class="max-w-7xl mx-auto px-4 sm:px-6 pt-36 pb-8 flex-1 w-full relative z-10">
         
-        <!-- Hero Title -->
         <div class="text-center max-w-3xl mx-auto mb-12">
             <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold bg-gold/10 text-gold border border-gold/40 mb-4 shadow-glow-gold uppercase tracking-wider">
                 <i class="fa-solid fa-bolt text-gold"></i>
@@ -207,14 +190,12 @@
             </p>
         </div>
 
-        <!-- Global Fast Sliders Card -->
         <div class="gold-glass-card rounded-3xl p-6 sm:p-8 mb-8 shadow-2xl">
             <h2 class="text-sm font-black uppercase tracking-wider text-gold mb-6 flex items-center gap-2.5">
                 <i data-lucide="sliders" class="w-4 h-4 text-gold"></i>
                 Parámetros Generales de Uso
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Daily Km -->
                 <div class="bg-black/50 border border-gold/20 p-4 rounded-2xl">
                     <div class="flex justify-between items-center mb-2">
                         <label class="text-xs font-medium text-slate-300">Recorrido Diario (Km):</label>
@@ -223,7 +204,6 @@
                     <input type="range" id="dailyKm" min="5" max="250" value="30" step="5" oninput="updateCalculations()" class="w-full">
                 </div>
 
-                <!-- Fuel Price -->
                 <div class="bg-black/50 border border-gold/20 p-4 rounded-2xl">
                     <div class="flex justify-between items-center mb-2">
                         <label class="text-xs font-medium text-slate-300">Precio Combustible (€/L):</label>
@@ -232,7 +212,6 @@
                     <input type="range" id="fuelPrice" min="1.0" max="2.5" value="1.60" step="0.05" oninput="updateCalculations()" class="w-full">
                 </div>
 
-                <!-- Elec Price -->
                 <div class="bg-black/50 border border-gold/20 p-4 rounded-2xl">
                     <div class="flex justify-between items-center mb-2">
                         <label class="text-xs font-medium text-slate-300">Precio Elec. Nocturna (€/kWh):</label>
@@ -243,10 +222,8 @@
             </div>
         </div>
 
-        <!-- Side by Side Comparative Inputs -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
             
-            <!-- COMBUSTION CAR COLUMN -->
             <div class="gold-glass-card rounded-3xl p-6 sm:p-8 border-red-500/30 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between pb-4 mb-6 border-b border-white/10">
@@ -271,7 +248,6 @@
                             <input type="range" id="iceCarPrice" min="5000" max="100000" value="25000" step="1000" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Consumption -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Consumo (Litros / 100 Km):</span>
@@ -280,7 +256,6 @@
                             <input type="range" id="iceConsumption" min="3" max="18" value="6.5" step="0.5" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Parkimeter -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Coste Mensual Parkímetros (€/mes):</span>
@@ -289,7 +264,6 @@
                             <input type="range" id="iceParking" min="0" max="300" value="60" step="10" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Registration Tax -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Impuesto de Matriculación (€ - Pago único):</span>
@@ -298,7 +272,6 @@
                             <input type="range" id="iceRegTax" min="0" max="5000" value="900" step="100" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Road Tax -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Impuesto de Circulación Anual (€/año):</span>
@@ -307,7 +280,6 @@
                             <input type="range" id="iceRoadTax" min="0" max="500" value="140" step="10" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Maintenance -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Mantenimiento Anual Promedio (€/año):</span>
@@ -316,7 +288,6 @@
                             <input type="range" id="iceMaint" min="100" max="2000" value="500" step="50" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Insurance -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Tarifa Anual del Seguro (€/año):</span>
@@ -328,7 +299,6 @@
                 </div>
             </div>
 
-            <!-- ELECTRIC CAR COLUMN -->
             <div class="gold-glass-card rounded-3xl p-6 sm:p-8 border-gold/50 flex flex-col justify-between shadow-glow-gold">
                 <div>
                     <div class="flex items-center justify-between pb-4 mb-6 border-b border-gold/20">
@@ -344,7 +314,6 @@
                     </div>
 
                     <div class="space-y-4">
-                        <!-- Car Price -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Precio del Coche (€):</span>
@@ -353,7 +322,6 @@
                             <input type="range" id="evCarPrice" min="5000" max="100000" value="32000" step="1000" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Charger Installation -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-semibold text-gold">Punto de Recarga + Instalación Auled (€):</span>
@@ -362,7 +330,6 @@
                             <input type="range" id="evChargerCost" min="500" max="3500" value="1200" step="100" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Consumption -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Consumo (kWh / 100 Km):</span>
@@ -371,7 +338,6 @@
                             <input type="range" id="evConsumption" min="8" max="35" value="15.0" step="0.5" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Parkimeter -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Coste Mensual Parkímetros (€/mes):</span>
@@ -380,7 +346,6 @@
                             <input type="range" id="evParking" min="0" max="300" value="0" step="10" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Registration Tax -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Impuesto de Matriculación (€ - Exento):</span>
@@ -389,7 +354,6 @@
                             <input type="range" id="evRegTax" min="0" max="5000" value="0" step="100" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Road Tax -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Impuesto de Circulación Anual (€/año):</span>
@@ -398,7 +362,6 @@
                             <input type="range" id="evRoadTax" min="0" max="500" value="35" step="5" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Maintenance -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Mantenimiento Anual Promedio (€/año):</span>
@@ -407,7 +370,6 @@
                             <input type="range" id="evMaint" min="50" max="2000" value="180" step="10" oninput="updateCalculations()" class="w-full">
                         </div>
 
-                        <!-- Insurance -->
                         <div>
                             <div class="flex justify-between text-xs mb-1">
                                 <span class="text-slate-300 font-normal">Tarifa Anual del Seguro (€/año):</span>
@@ -421,18 +383,15 @@
 
         </div>
 
-        <!-- Key Results Banner & Chart Section -->
         <div class="gold-glass-card rounded-3xl p-6 sm:p-8 mb-4">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 
-                <!-- Highlights Grid (5 cols) -->
                 <div class="lg:col-span-5 space-y-5">
                     <h3 class="text-xs font-black uppercase tracking-wider text-gold flex items-center gap-2">
                         <i data-lucide="trending-up" class="w-4 h-4 text-gold"></i>
                         Resultados de Amortización
                     </h3>
 
-                    <!-- Big Box 1: Annual Savings -->
                     <div class="bg-black/60 border border-gold/50 rounded-2xl p-6 text-center relative overflow-hidden shadow-glow-gold">
                         <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1">Ahorro Recurrente Anual</p>
                         <div class="text-4xl sm:text-5xl font-black text-gold my-2 text-glow-gold" id="annualSavingsText">
@@ -443,7 +402,6 @@
                         </p>
                     </div>
 
-                    <!-- Big Box 2: Payback Period -->
                     <div class="bg-black/60 border border-gold/20 rounded-2xl p-6 text-center">
                         <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1">Tiempo para Amortizar la Inversión</p>
                         <div class="text-3xl sm:text-4xl font-black text-white my-1" id="paybackYearsText">
@@ -460,7 +418,6 @@
                     </button>
                 </div>
 
-                <!-- Interactive Chart (7 cols) -->
                 <div class="lg:col-span-7 bg-black/60 p-5 sm:p-6 border border-gold/20 rounded-2xl">
                     <div class="flex justify-between items-center mb-4">
                         <h4 class="text-xs font-bold uppercase text-slate-200 flex items-center gap-2">
@@ -479,12 +436,10 @@
 
     </main>
 
-    <!-- Banner Imagen de Financiación Institucional (De lado a lado y pegado al footer) -->
     <section class="w-full relative z-10 bg-white/95 border-t border-white/20 py-4 md:py-6 flex justify-center items-center shadow-lg">
         <img src="financiacion.png" alt="Financiado por la Unión Europea" class="max-h-16 md:max-h-20 w-auto object-contain">
     </section>
 
-    <!-- Modal Lead Request -->
     <div id="leadModal" class="fixed inset-0 bg-black/90 backdrop-blur-md z-50 flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300">
         <div class="gold-glass-card rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-glow-gold relative transform scale-95 transition-transform duration-300 border border-gold/50" id="modalContent">
             <button onclick="closeLeadModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white p-2">
@@ -520,7 +475,6 @@
         </div>
     </div>
     
-    <!-- Full Footer Exact Copy -->
 <footer class="bg-[#1d1d1d] border-t border-gold/20 pt-16 pb-12 text-slate-400 text-xs relative z-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mb-12">
@@ -535,7 +489,6 @@
                 </p>
             </div>
 
-            <!-- Columna 2: Información (Centrada siempre) -->
             <div class="flex flex-col items-center text-center">
                 <h5 class="text-white font-bold uppercase tracking-wider mb-4 text-sm">Información</h5>
                 <ul class="space-y-2.5">
@@ -545,7 +498,6 @@
                 </ul>
             </div>
 
-            <!-- Columna 3: Contáctanos (Centrado en móvil, a la izquierda en PC) -->
             <div class="flex flex-col items-center md:items-start text-center md:text-left">
                 <h5 class="text-white font-bold uppercase tracking-wider mb-4 text-sm">Contáctanos</h5>
                 <ul class="space-y-3 flex flex-col items-center md:items-start">
@@ -576,9 +528,7 @@
     </div>
 </footer>
     
-    <!-- JavaScript Dynamic Particle Canvas & Interactive Logic -->
     <script>
-        // Matrix Canvas Particles logic
         const canvas = document.getElementById('canvas-matrix');
         const ctx = canvas.getContext('2d');
         let particles = [];
@@ -650,7 +600,6 @@
             requestAnimationFrame(animateCanvas);
         }
 
-        // Calculation Engine and Chart Logic
         let costChartInstance = null;
 
         window.onload = function() {
@@ -674,12 +623,10 @@
         }
 
         function updateCalculations() {
-            // Read Inputs
             const dailyKm = getNum('dailyKm');
             const fuelPrice = getNum('fuelPrice');
             const elecPrice = getNum('elecPrice');
 
-            // ICE Inputs
             const iceCarPrice = getNum('iceCarPrice');
             const iceConsumption = getNum('iceConsumption');
             const iceParking = getNum('iceParking');
@@ -688,7 +635,6 @@
             const iceMaint = getNum('iceMaint');
             const iceInsurance = getNum('iceInsurance');
 
-            // EV Inputs
             const evCarPrice = getNum('evCarPrice');
             const evChargerCost = getNum('evChargerCost');
             const evConsumption = getNum('evConsumption');
@@ -698,7 +644,6 @@
             const evMaint = getNum('evMaint');
             const evInsurance = getNum('evInsurance');
 
-            // Update Labels
             document.getElementById('dailyKmVal').innerText = `${dailyKm} km/día`;
             document.getElementById('fuelPriceVal').innerText = `${fuelPrice.toFixed(2)} €/L`;
             document.getElementById('elecPriceVal').innerText = `${elecPrice.toFixed(2)} €/kWh`;
@@ -720,34 +665,26 @@
             document.getElementById('evMaintVal').innerText = `${evMaint} €/año`;
             document.getElementById('evInsuranceVal').innerText = `${evInsurance} €/año`;
 
-            // Annual Distance
             const annualKm = dailyKm * 365;
 
-            // Annual Energy / Fuel Costs
             const annualFuelCost = (annualKm / 100) * iceConsumption * fuelPrice;
             const annualElecCost = (annualKm / 100) * evConsumption * elecPrice;
 
-            // Total Annual Operating Costs (Excluding upfront purchase)
             const annualIceOpCost = annualFuelCost + (iceParking * 12) + iceRoadTax + iceMaint + iceInsurance;
             const annualEvOpCost = annualElecCost + (evParking * 12) + evRoadTax + evMaint + evInsurance;
 
-            // Savings Metrics
             const annualSavings = Math.max(0, annualIceOpCost - annualEvOpCost);
             const monthlySavings = annualSavings / 12;
 
-            // Payback Period on Charger Installation (Years)
             const paybackYears = annualSavings > 0 ? (evChargerCost / annualSavings) : 0;
 
-            // Update UI Outputs
             document.getElementById('annualSavingsText').innerText = `${Math.round(annualSavings).toLocaleString('es-ES')} €`;
             document.getElementById('monthlySavingsText').innerText = `${Math.round(monthlySavings).toLocaleString('es-ES')} €`;
             document.getElementById('paybackYearsText').innerText = paybackYears > 0 ? `${paybackYears.toFixed(2)} Años` : 'N/A';
 
-            // Chart Data Generation (Years 0 to 5)
             const iceYearsData = [];
             const evYearsData = [];
 
-            // Year 0: Purchase + Reg Tax + Charger Cost
             const iceInitial = iceCarPrice + iceRegTax;
             const evInitial = evCarPrice + evRegTax + evChargerCost;
 
@@ -832,7 +769,6 @@
             costChartInstance.update();
         }
 
-        // Modal Controls
         function openLeadModal() {
             const modal = document.getElementById('leadModal');
             const content = document.getElementById('modalContent');
@@ -861,7 +797,6 @@
 
             const message = `Hola, buen día. He realizado un estudio en vuestra calculadora online.%0A%0A*Mis Datos:*%0A- Nombre: ${encodeURIComponent(name)}%0A- Teléfono: ${encodeURIComponent(phone)}%0A- Ubicación: ${encodeURIComponent(location)}%0A%0A*Resultado de mi Estudio:*%0A- Recorrido: ${encodeURIComponent(km)}%0A- Ahorro Anual Estimado: ${encodeURIComponent(annualSavings)}%0A- Tiempo de Amortización: ${encodeURIComponent(paybackYears)}%0A%0ADeseo solicitar un presupuesto oficial para la instalación de un punto de carga.`;
 
-            // Direct WhatsApp link to Argieder phone line
             window.open(`https://wa.me/34604113451?text=${message}`, '_blank');
             closeLeadModal();
         }
