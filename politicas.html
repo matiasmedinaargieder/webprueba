@@ -4,16 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Política de Cookies | Argieder</title>
-    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Montserrat & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <!-- Favicon -->
     <link rel="icon" type="image/png" href="logoargieder.png">
 
     <script>
@@ -59,7 +55,6 @@
             font-family: 'Inter', sans-serif;
         }
 
-        /* Neumorphic Dark Card with Golden Glow on Hover */
         .gold-glass-card {
             background: rgba(29, 29, 29, 0.85);
             backdrop-filter: blur(12px);
@@ -80,19 +75,15 @@
 </head>
 <body class="relative min-h-screen selection:bg-gold selection:text-black font-body">
 
-    <!-- Background Dynamic Particle Mesh Canvas -->
     <canvas id="canvas-matrix" class="fixed inset-0 pointer-events-none z-0 opacity-40"></canvas>
 
-    <!-- Header con logos a los extremos, menú centrado y efecto Blur translúcido -->
     <header class="fixed top-0 left-0 w-full z-50 bg-darkBg/80 backdrop-blur-md border-b border-gold/20 px-4 lg:px-8 py-3.5 transition-all">
         <div class="max-w-7xl mx-auto flex justify-between items-center gap-2">
             
-            <!-- Logo Izquierdo: logoargieder.png -->
             <a href="https://argieder.es/" class="flex items-center shrink-0 group">
                 <img src="logoargieder.png" alt="Argieder Logo" class="h-8 md:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
             </a>
 
-            <!-- Menú de Navegación Central (Solo visible en PC) -->
             <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-slate-300">
     <a href="https://argieder.es/" class="hover:text-gold transition-colors py-1">Inicio</a>
     <a href="https://argieder.es/#factura" class="hover:text-gold transition-colors py-1">Ahorra en tu factura</a>
@@ -101,27 +92,23 @@
     <a href="https://argieder.es/#contacto" class="hover:text-gold transition-colors py-1">Contacto</a>
 </nav>
                 
-                <!-- Botón Verde visible en PC -->
 <a href="https://argieder.es/calculadora/" class="hidden md:inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-400 text-xs font-bold uppercase tracking-wider hover:bg-emerald-500/20 hover:border-emerald-400 hover:shadow-[0_0_28px_rgba(52,211,153,0.3)] transition-all duration-300 whitespace-nowrap">
     <i class="fa-solid fa-euro-sign text-emerald-400 text-xs"></i>
     <span>CALCULA TU AHORRO CON AULED</span>
 </a>
             </nav>
 
-            <!-- Botón Verde visible SOLO en Celular -->
             <a href="https://argieder.es/calculadora/" class="md:hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-400 text-[11px] font-bold uppercase tracking-wider whitespace-nowrap shrink-0">
                 <i class="fa-solid fa-euro-sign text-emerald-400 text-[10px]"></i>
                 <span>ahorra con auled</span>
             </a>
 
-            <!-- Logo Derecho: logoauled.png -->
             <a href="https://argieder.es/auledchargerdesign/" class="flex items-center shrink-0 group">
                 <img src="logoauled.png" alt="Auled Logo" class="h-8 md:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
             </a>
 
         </div>
 
-        <!-- Menú Móvil Secundario -->
         <div class="md:hidden flex justify-center items-center gap-4 pt-3 border-t border-white/5 mt-2 text-xs font-medium text-slate-300 overflow-x-auto whitespace-nowrap">
             <a href="https://argieder.es/" class="hover:text-gold">Inicio</a>
             <a href="https://argieder.es/#factura" class="hover:text-gold">Factura</a>
@@ -131,10 +118,8 @@
         </div>
     </header>
 
-    <!-- CONTENIDO PRINCIPAL: POLÍTICA DE COOKIES -->
     <main class="relative pt-36 pb-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto z-10 font-body">
         
-        <!-- Encabezado de la página -->
         <div class="text-center space-y-4 mb-12">
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/10 border border-gold/40 text-gold text-xs font-semibold tracking-wider uppercase shadow-glow-gold">
                 <i class="fa-solid fa-cookie-bite text-gold"></i> Transparencia y Privacidad
@@ -148,10 +133,8 @@
             <p class="text-slate-400 text-sm font-medium">www.argieder.es / www.argieder.com</p>
         </div>
 
-        <!-- Tarjeta del Contenido de Cookies -->
         <div class="gold-glass-card rounded-3xl p-6 sm:p-10 md:p-12 border border-gold/30 shadow-2xl space-y-10 text-slate-300 text-sm md:text-base leading-relaxed">
 
-            <!-- Introducción -->
             <section class="space-y-4 border-b border-gold/20 pb-8">
                 <p>
                     El acceso a este Sitio Web puede implicar la utilización de cookies. Las cookies son pequeñas cantidades de información que se almacenan en el navegador utilizado por cada Usuario —en los distintos dispositivos que pueda utilizar para navegar— para que el servidor recuerde cierta información que posteriormente y únicamente el servidor que la implementó leerá. Las cookies facilitan la navegación, la hacen más amigable, y no dañan el dispositivo de navegación.
@@ -167,7 +150,6 @@
                 </p>
             </section>
 
-            <!-- Cookies Propias -->
             <section class="space-y-4 border-b border-gold/20 pb-8">
                 <h2 class="text-xl md:text-2xl font-bold text-gold font-sans uppercase flex items-center gap-3">
                     <span class="w-8 h-8 rounded-lg bg-gold/10 border border-gold/40 flex items-center justify-center text-gold text-sm shrink-0"><i class="fa-solid fa-shield-halved text-xs"></i></span>
@@ -178,7 +160,6 @@
                 </p>
             </section>
 
-            <!-- Cookies de Terceros -->
             <section class="space-y-4 border-b border-gold/20 pb-8">
                 <h2 class="text-xl md:text-2xl font-bold text-gold font-sans uppercase flex items-center gap-3">
                     <span class="w-8 h-8 rounded-lg bg-gold/10 border border-gold/40 flex items-center justify-center text-gold text-sm shrink-0"><i class="fa-solid fa-network-wired text-xs"></i></span>
@@ -201,7 +182,6 @@
                 </p>
             </section>
 
-            <!-- Deshabilitar, rechazar y eliminar cookies -->
             <section class="space-y-4">
                 <h2 class="text-xl md:text-2xl font-bold text-gold font-sans uppercase flex items-center gap-3">
                     <span class="w-8 h-8 rounded-lg bg-gold/10 border border-gold/40 flex items-center justify-center text-gold text-sm shrink-0"><i class="fa-solid fa-ban text-xs"></i></span>
@@ -216,12 +196,10 @@
 
     </main>
 
-    <!-- Full Footer Exact Copy -->
 <footer class="bg-[#1d1d1d] border-t border-gold/20 pt-16 pb-12 text-slate-400 text-xs relative z-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mb-12">
             
-            <!-- Columna 1: Logo y descripción (Centrado en móvil, a la izquierda en PC) -->
             <div class="space-y-4 flex flex-col items-center md:items-start text-center md:text-left">
                 <div class="flex items-center gap-3">
                     <img src="logoargieder.png" alt="Argieder Logo" class="h-8 w-auto object-contain">
@@ -231,7 +209,6 @@
                 </p>
             </div>
 
-            <!-- Columna 2: Información (Centrada siempre) -->
             <div class="flex flex-col items-center text-center">
                 <h5 class="text-white font-bold uppercase tracking-wider mb-4 text-sm">Información</h5>
                 <ul class="space-y-2.5">
@@ -241,7 +218,6 @@
                 </ul>
             </div>
 
-            <!-- Columna 3: Contáctanos (Centrado en móvil, a la izquierda en PC) -->
             <div class="flex flex-col items-center md:items-start text-center md:text-left">
                 <h5 class="text-white font-bold uppercase tracking-wider mb-4 text-sm">Contáctanos</h5>
                 <ul class="space-y-3 flex flex-col items-center md:items-start">
@@ -272,7 +248,6 @@
     </div>
 </footer>
 
-    <!-- JavaScript Dynamic Particle Canvas -->
     <script>
         const canvas = document.getElementById('canvas-matrix');
         const ctx = canvas.getContext('2d');
