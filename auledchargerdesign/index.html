@@ -11,17 +11,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/x-icon" href="LOGO-AULED.ico">
     <title>Auled Charger Design</title>
-    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- FontAwesome Icons & Lucide Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://unpkg.com/lucide@latest"></script>
 
-<!-- Línea del Favicon (.png) -->
     <link rel="icon" type="image/png" href="logoauled.png">
     
     <script>
@@ -76,7 +72,6 @@
             font-family: 'Inter', sans-serif;
         }
 
-        /* Glassmorphism Card Style */
         .gold-glass-card {
             background: rgba(29, 29, 29, 0.85);
             backdrop-filter: blur(12px);
@@ -100,19 +95,15 @@
 </head>
 <body class="relative min-h-screen selection:bg-gold selection:text-black flex flex-col justify-between font-sans">
 
-    <!-- Background Dynamic Particle Mesh Canvas -->
     <canvas id="canvas-matrix" class="fixed inset-0 pointer-events-none z-0 opacity-40"></canvas>
 
-    <!-- Header con logos a los extremos, menú centrado y efecto Blur translúcido -->
     <header class="fixed top-0 left-0 w-full z-50 bg-darkBg/80 backdrop-blur-md border-b border-gold/20 px-4 lg:px-8 py-3.5 transition-all">
         <div class="max-w-7xl mx-auto flex justify-between items-center gap-2">
             
-            <!-- Logo Izquierdo: logoargieder.png -->
             <a href="https://argieder.es/" class="flex items-center shrink-0 group">
                 <img src="logoargieder.png" alt="Argieder Logo" class="h-8 md:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
             </a>
 
-            <!-- Menú de Navegación Central (Solo visible en PC) -->
             <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-slate-300">
     <a href="https://argieder.es/" class="hover:text-gold transition-colors py-1">Inicio</a>
     <a href="https://argieder.es/#factura" class="hover:text-gold transition-colors py-1">Ahorra en tu factura</a>
@@ -121,27 +112,23 @@
     <a href="https://argieder.es/#contacto" class="hover:text-gold transition-colors py-1">Contacto</a>
 </nav>
                 
-                <!-- Botón Verde visible en PC -->
 <a href="https://argieder.es/calculadora/" class="hidden md:inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-400 text-xs font-bold uppercase tracking-wider hover:bg-emerald-500/20 hover:border-emerald-400 hover:shadow-[0_0_28px_rgba(52,211,153,0.3)] transition-all duration-300 whitespace-nowrap">
     <i class="fa-solid fa-euro-sign text-emerald-400 text-xs"></i>
     <span>CALCULA TU AHORRO CON AULED</span>
 </a>
             </nav>
 
-            <!-- Botón Verde visible SOLO en Celular -->
             <a href="https://argieder.es/calculadora/" class="md:hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-400 text-[11px] font-bold uppercase tracking-wider whitespace-nowrap shrink-0">
                 <i class="fa-solid fa-euro-sign text-emerald-400 text-[10px]"></i>
                 <span>ahorra con auled</span>
             </a>
 
-            <!-- Logo Derecho: logoauled.png -->
             <a href="https://argieder.es/auledchargerdesign/" class="flex items-center shrink-0 group">
                 <img src="logoauled.png" alt="Auled Logo" class="h-8 md:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
             </a>
 
         </div>
 
-        <!-- Menú Móvil Secundario -->
         <div class="md:hidden flex justify-center items-center gap-4 pt-3 border-t border-white/5 mt-2 text-xs font-medium text-slate-300 overflow-x-auto whitespace-nowrap">
             <a href="https://argieder.es/" class="hover:text-gold">Inicio</a>
             <a href="https://argieder.es/#factura" class="hover:text-gold">Factura</a>
@@ -151,10 +138,8 @@
         </div>
     </header>
 
-    <!-- Main Content -->
     <main class="max-w-7xl mx-auto px-4 sm:px-6 pt-36 pb-12 flex-1 w-full relative z-10 space-y-20">
         
-        <!-- Hero Section -->
         <div class="text-center max-w-4xl mx-auto">
             <div class="flex justify-center mb-6">
                 <img src="logoauled.png" alt="Auled Charger Design" class="h-[100px] md:h-[130px] w-auto object-contain">
@@ -167,7 +152,6 @@
             </p>
         </div>
 
-        <!-- Sección Nuestros Servicios -->
         <section>
             <h2 class="text-center text-xl font-bold uppercase tracking-widest text-gold mb-10">
                 Nuestros Servicios
@@ -177,7 +161,6 @@
                 <!-- 3 Tarjetas Principales de Servicio -->
                 <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
                     
-                    <!-- Tarjeta 1 -->
                     <div class="gold-glass-card rounded-2xl p-6 text-center flex flex-col justify-between items-center border border-gold/30">
                         <div class="mb-4 text-gold">
                             <i data-lucide="lightbulb" class="w-10 h-10 mx-auto"></i>
@@ -188,7 +171,6 @@
                         </p>
                     </div>
 
-                    <!-- Tarjeta 2 -->
                     <div class="gold-glass-card rounded-2xl p-6 text-center flex flex-col justify-between items-center border border-gold/30">
                         <div class="mb-4 text-gold">
                             <i data-lucide="zap" class="w-10 h-10 mx-auto"></i>
@@ -199,7 +181,6 @@
                         </p>
                     </div>
 
-                    <!-- Tarjeta 3 -->
                     <div class="gold-glass-card rounded-2xl p-6 text-center flex flex-col justify-between items-center border border-gold/30">
                         <div class="mb-4 text-gold">
                             <i data-lucide="settings" class="w-10 h-10 mx-auto"></i>
@@ -212,7 +193,6 @@
 
                 </div>
 
-                <!-- Bloque lateral de contacto directo -->
                 <div class="md:col-span-4 rounded-2xl p-6 flex flex-col justify-center items-center text-center space-y-4">
                     <p class="text-xs font-sans text-white tracking-wider uppercase leading-relaxed">
                         Si alguna de estas soluciones le interesa, contáctenos vía:
@@ -231,10 +211,8 @@
             </div>
         </section>
 
-        <!-- Sección Deslizador de Servicios e Información (CORREGIDO) -->
         <section class="max-w-4xl mx-auto relative px-4 sm:px-12">
             
-            <!-- Flechas de Navegación -->
             <button onclick="moveSlide(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/60 border border-gold/30 text-gold flex items-center justify-center hover:bg-gold hover:text-black transition-all shadow-glow-gold">
                 <i data-lucide="chevron-left" class="w-6 h-6"></i>
             </button>
@@ -242,12 +220,9 @@
                 <i data-lucide="chevron-right" class="w-6 h-6"></i>
             </button>
 
-            <!-- Ventana Máscara del Deslizador -->
             <div class="overflow-hidden w-full">
-                <!-- Pista deslizable horizontal -->
                 <div id="sliderTrack" class="flex transition-transform duration-500 ease-in-out w-full">
                     
-                    <!-- SLIDE 1: Asesoría LED -->
                     <div class="w-full shrink-0 space-y-6 text-center px-4 py-6">
                         <h2 class="text-2xl sm:text-4xl font-black text-white leading-tight">
                             Nuestra Asesoría en Tecnología Led puede aportarte:
@@ -287,7 +262,6 @@
                         </div>
                     </div>
 
-                    <!-- SLIDE 2: Instalación de Cargadores -->
                     <div class="w-full shrink-0 space-y-6 text-center px-4 py-6">
                         <h2 class="text-2xl sm:text-4xl font-black text-white leading-tight">
                             Instalación de Cargador de Coche Eléctrico en:
@@ -315,7 +289,6 @@
                         </div>
                     </div>
 
-                    <!-- SLIDE 3: Mantenimiento Eléctrico -->
                     <div class="w-full shrink-0 space-y-6 text-center px-4 py-6">
                         <h2 class="text-2xl sm:text-4xl font-black text-white leading-tight">
                             Mantenimiento eléctrico:
@@ -354,7 +327,6 @@
                 </div>
             </div>
 
-            <!-- Indicadores de Puntos (Dots) -->
             <div class="flex justify-center items-center gap-2 mt-6">
                 <button onclick="goToSlide(0)" class="dot-btn w-2.5 h-2.5 rounded-full bg-gold transition-all duration-300 opacity-100 scale-125"></button>
                 <button onclick="goToSlide(1)" class="dot-btn w-2.5 h-2.5 rounded-full bg-white/30 transition-all duration-300 opacity-50 hover:opacity-100"></button>
@@ -363,7 +335,6 @@
 
         </section>
 
-        <!-- Sección Catálogo de Cargadores (TAMAÑO Y MÁSCARA AMPLIADOS) -->
         <section class="space-y-12 max-w-6xl mx-auto">
             <div class="text-center">
                 <h2 class="text-lg sm:text-xl font-bold text-slate-300">
@@ -371,10 +342,8 @@
                 </h2>
             </div>
 
-            <!-- Grid de 8 Cargadores -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
 
-                <!-- Cargador 1: Orbis Viaris ISI -->
                 <div onclick="openChargerModal('modal-1')" class="group relative overflow-hidden rounded-3xl aspect-[3/4] gold-glass-card border border-gold/30 cursor-pointer transition-all duration-500 hover:border-gold hover:shadow-glow-gold">
                     <img src="cargadororbisisi.png" alt="Orbis Viaris ISI" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     
@@ -395,7 +364,6 @@
                     </div>
                 </div>
 
-                <!-- Cargador 2: Orbis Viaris Combi Doble -->
                 <div onclick="openChargerModal('modal-2')" class="group relative overflow-hidden rounded-3xl aspect-[3/4] gold-glass-card border border-gold/30 cursor-pointer transition-all duration-500 hover:border-gold hover:shadow-glow-gold">
                     <img src="cargadororbisviarisdoble.png" alt="Orbis Viaris Combi Doble" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     
@@ -415,7 +383,6 @@
                     </div>
                 </div>
 
-                <!-- Cargador 3: Policharger NW T2 -->
                 <div onclick="openChargerModal('modal-3')" class="group relative overflow-hidden rounded-3xl aspect-[3/4] gold-glass-card border border-gold/30 cursor-pointer transition-all duration-500 hover:border-gold hover:shadow-glow-gold">
                     <img src="cargadorpolichargernwt2.png" alt="Policharger NW T2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     
@@ -435,7 +402,6 @@
                     </div>
                 </div>
 
-                <!-- Cargador 4: Policharger ÖN T2 -->
                 <div onclick="openChargerModal('modal-4')" class="group relative overflow-hidden rounded-3xl aspect-[3/4] gold-glass-card border border-gold/30 cursor-pointer transition-all duration-500 hover:border-gold hover:shadow-glow-gold">
                     <img src="cargadorpolichargeront2.png" alt="Policharger ÖN T2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     
@@ -455,7 +421,6 @@
                     </div>
                 </div>
 
-                <!-- Cargador 5: V2C Trydan -->
                 <div onclick="openChargerModal('modal-5')" class="group relative overflow-hidden rounded-3xl aspect-[3/4] gold-glass-card border border-gold/30 cursor-pointer transition-all duration-500 hover:border-gold hover:shadow-glow-gold">
                     <img src="cargadortrydan.jpg" alt="V2C Trydan" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     
@@ -475,7 +440,6 @@
                     </div>
                 </div>
 
-                <!-- Cargador 6: V2C Trydan Pro -->
                 <div onclick="openChargerModal('modal-6')" class="group relative overflow-hidden rounded-3xl aspect-[3/4] gold-glass-card border border-gold/30 cursor-pointer transition-all duration-500 hover:border-gold hover:shadow-glow-gold">
                     <img src="cargadortrydanpro.png" alt="V2C Trydan Pro" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     
@@ -495,7 +459,6 @@
                     </div>
                 </div>
 
-                <!-- Cargador 7: Ohme Home Pro 7.4kW -->
                 <div onclick="openChargerModal('modal-7')" class="group relative overflow-hidden rounded-3xl aspect-[3/4] gold-glass-card border border-gold/30 cursor-pointer transition-all duration-500 hover:border-gold hover:shadow-glow-gold">
                     <img src="cargadorohme7kw.png" alt="Ohme Home Pro 7.4kW" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     
@@ -515,7 +478,6 @@
                     </div>
                 </div>
 
-                <!-- Cargador 8: Ohme Home Pro 11kW -->
                 <div onclick="openChargerModal('modal-8')" class="group relative overflow-hidden rounded-3xl aspect-[3/4] gold-glass-card border border-gold/30 cursor-pointer transition-all duration-500 hover:border-gold hover:shadow-glow-gold">
                     <img src="cargadorhome11kw.png" alt="Ohme Home Pro 11kW" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     
@@ -537,7 +499,6 @@
 
             </div>
 
-            <!-- Botón de WhatsApp debajo de los 8 cargadores -->
             <div class="flex justify-center pt-6">
                 <a href="https://wa.me/34604113451" target="_blank" class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-emerald-500 text-white font-bold text-xs sm:text-sm uppercase tracking-wider hover:bg-emerald-400 shadow-glow-green transition-all transform hover:scale-105 text-center">
                     <i class="fa-brands fa-whatsapp text-xl"></i>
@@ -548,11 +509,9 @@
 
     </main>
 
-    <!-- MODAL SUTIL PARA DISPOSITIVOS MÓVILES (SOLO MÓVIL) -->
     <div id="mobile-charger-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden lg:hidden items-center justify-center p-4 transition-opacity duration-300 opacity-0" onclick="closeChargerModal()">
         <div class="gold-glass-card border border-gold/40 rounded-3xl p-6 w-full max-w-sm text-left relative space-y-4 shadow-glow-gold transform scale-95 transition-transform duration-300" onclick="event.stopPropagation()">
             
-            <!-- Botón CERRAR -->
             <button onclick="closeChargerModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/10 text-gold flex items-center justify-center font-bold text-sm hover:bg-gold hover:text-black transition-all">
                 ✕
             </button>
@@ -567,7 +526,6 @@
         </div>
     </div>
 
-    <!-- JAVASCRIPT DE CONTROL DEL MODAL MÓVIL -->
     <script>
         const chargerData = {
             'modal-1': {
@@ -646,7 +604,6 @@
         };
 
         function openChargerModal(key) {
-            // Ejecutar únicamente en dispositivos móviles o pantallas reducidas
             if (window.innerWidth < 1024 && chargerData[key]) {
                 const modal = document.getElementById('mobile-charger-modal');
                 const title = document.getElementById('modal-title');
@@ -681,12 +638,10 @@
         }
     </script>
 
-    <!-- Banner Imagen de Financiación Institucional -->
     <section class="w-full relative z-10 bg-white/95 border-t border-white/20 py-4 md:py-6 flex justify-center items-center shadow-lg">
         <img src="financiacion.png" alt="Financiado por la Unión Europea" class="max-h-16 md:max-h-20 w-auto object-contain">
     </section>
 
-    <!-- Modal Lead Request -->
     <div id="leadModal" class="fixed inset-0 bg-black/90 backdrop-blur-md z-50 flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300">
         <div class="gold-glass-card rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-glow-gold relative transform scale-95 transition-transform duration-300 border border-gold/50" id="modalContent">
             <button onclick="closeLeadModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white p-2">
@@ -722,12 +677,10 @@
         </div>
     </div>
     
-    <!-- Full Footer Exact Copy -->
 <footer class="bg-[#1d1d1d] border-t border-gold/20 pt-16 pb-12 text-slate-400 text-xs relative z-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mb-12">
             
-            <!-- Columna 1: Logo y descripción (Centrado en móvil, a la izquierda en PC) -->
             <div class="space-y-4 flex flex-col items-center md:items-start text-center md:text-left">
                 <div class="flex items-center gap-3">
                     <img src="logoargieder.png" alt="Argieder Logo" class="h-8 w-auto object-contain">
@@ -737,7 +690,6 @@
                 </p>
             </div>
 
-            <!-- Columna 2: Información (Centrada siempre) -->
             <div class="flex flex-col items-center text-center">
                 <h5 class="text-white font-bold uppercase tracking-wider mb-4 text-sm">Información</h5>
                 <ul class="space-y-2.5">
@@ -747,7 +699,6 @@
                 </ul>
             </div>
 
-            <!-- Columna 3: Contáctanos (Centrado en móvil, a la izquierda en PC) -->
             <div class="flex flex-col items-center md:items-start text-center md:text-left">
                 <h5 class="text-white font-bold uppercase tracking-wider mb-4 text-sm">Contáctanos</h5>
                 <ul class="space-y-3 flex flex-col items-center md:items-start">
@@ -778,9 +729,7 @@
     </div>
 </footer>
 
-    <!-- JavaScript Dynamic Particle Canvas & Lucide Icons -->
     <script>
-        // Matrix Canvas Particles logic
         const canvas = document.getElementById('canvas-matrix');
         const ctx = canvas.getContext('2d');
         let particles = [];
@@ -857,7 +806,6 @@
             animateCanvas();
             lucide.createIcons();
             
-            // Actualizar año actual en el footer automáticamente
             const yearSpan = document.getElementById('currentYear');
             if (yearSpan) {
                 yearSpan.textContent = new Date().getFullYear();
@@ -865,7 +813,6 @@
         };
         window.addEventListener('resize', resizeCanvas);
 
-        // Lógica para el Slider de Servicios
         let currentSlide = 0;
         const totalSlides = 3;
 
