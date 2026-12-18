@@ -4,16 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Argieder | Asesoría Energética Tecnológica</title>
-    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Montserrat & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <!-- Línea del Favicon (.png) -->
     <link rel="icon" type="image/png" href="logoargieder.png">
     
     <script>
@@ -106,19 +102,15 @@
 </head>
 <body class="relative min-h-screen selection:bg-gold selection:text-black">
 
-    <!-- Background Dynamic Particle Mesh Canvas -->
     <canvas id="canvas-matrix" class="fixed inset-0 pointer-events-none z-0 opacity-40"></canvas>
 
-   <!-- Header -->
     <header class="fixed top-0 left-0 w-full z-50 bg-darkBg/80 backdrop-blur-md border-b border-gold/20 px-4 lg:px-8 py-3.5 transition-all">
         <div class="max-w-7xl mx-auto flex justify-between items-center gap-2">
             
-            <!-- Logo Izquierdo -->
             <a href="https://argieder.es/" class="flex items-center shrink-0 group">
                 <img src="logoargieder.png" alt="Argieder Logo" class="h-8 md:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
             </a>
 
-            <!-- Menú de Navegación Central (PC) -->
             <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-slate-300">
                 <a href="https://argieder.es/" class="hover:text-gold transition-colors py-1">Inicio</a>
                 <a href="https://argieder.es/#factura" class="hover:text-gold transition-colors py-1">Ahorra en tu factura</a>
@@ -127,26 +119,22 @@
                 <a href="https://argieder.es/#contacto" class="hover:text-gold transition-colors py-1">Contacto</a>
             </nav>
                 
-            <!-- Botón Verde visible en PC -->
             <a href="https://argieder.es/calculadora/" class="hidden md:inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-400 text-xs font-bold uppercase tracking-wider hover:bg-emerald-500/20 hover:border-emerald-400 hover:shadow-[0_0_28px_rgba(52,211,153,0.3)] transition-all duration-300 whitespace-nowrap">
                 <i class="fa-solid fa-euro-sign text-emerald-400 text-xs"></i>
                 <span>CALCULA TU AHORRO CON AULED</span>
             </a>
 
-            <!-- Botón Verde visible SOLO en Celular -->
             <a href="https://argieder.es/calculadora/" class="md:hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-400 text-[11px] font-bold uppercase tracking-wider whitespace-nowrap shrink-0">
                 <i class="fa-solid fa-euro-sign text-emerald-400 text-[10px]"></i>
                 <span>ahorra con auled</span>
             </a>
 
-            <!-- Logo Derecho -->
             <a href="https://argieder.es/auledchargerdesign/" class="flex items-center shrink-0 group">
                 <img src="logoauled.png" alt="Auled Logo" class="h-8 md:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
             </a>
 
         </div>
 
-        <!-- Menú Móvil Secundario -->
         <div class="md:hidden flex justify-center items-center gap-4 pt-3 border-t border-white/5 mt-2 text-xs font-medium text-slate-300 overflow-x-auto whitespace-nowrap">
             <a href="https://argieder.es/" class="hover:text-gold">Inicio</a>
             <a href="https://argieder.es/#factura" class="hover:text-gold">Factura</a>
@@ -156,7 +144,6 @@
         </div>
     </header>
 
-    <!-- Sección Hero -->
     <section id="inicio" class="relative pt-36 pb-20 md:pt-44 md:pb-32 px-6 overflow-hidden z-10">
         <div class="max-w-4xl mx-auto flex flex-col items-center text-center space-y-8">
             
@@ -235,7 +222,6 @@
         </div>
     </section>
 
-    <!-- Sección Métricas -->
     <section id="metricas" class="pt-20 pb-16 px-6 relative z-10 border-t border-gold/20 scroll-light-reveal">
         <div class="max-w-7xl mx-auto">
             
@@ -291,7 +277,6 @@
         </div>
     </section>
 
-    <!-- Oficinas / Espacio de Trabajo -->
     <section class="relative z-10 border-t border-b border-gold/30 w-full overflow-hidden group my-8">
         <div class="relative w-full h-[350px] md:h-[450px] flex items-center justify-center overflow-hidden">
             <img src="oficinaequipo.png" alt="Espacio de trabajo Argieder" class="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 md:group-hover:scale-105">
@@ -312,7 +297,6 @@
         </div>
     </section>
 
-    <!-- Modal de Vídeo -->
     <div id="videoModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden opacity-0 transition-opacity duration-300 flex items-center justify-center p-4">
         <div class="relative max-w-3xl w-full bg-[#121318] rounded-3xl border border-gold/40 p-4 sm:p-6 shadow-2xl transform scale-95 transition-transform duration-300">
             <button onclick="closeVideoModal()" class="absolute -top-4 -right-4 w-10 h-10 rounded-full bg-gold text-black flex items-center justify-center font-bold shadow-lg hover:scale-110 transition-transform z-10">
@@ -327,7 +311,6 @@
         </div>
     </div>
 
-    <!-- Sección Asesoría -->
     <section class="py-24 px-6 relative z-10 scroll-light-reveal">
         <div class="max-w-7xl mx-auto">
             <div class="gold-glass-card rounded-3xl p-8 md:p-14 border border-gold/30 shadow-2xl relative overflow-hidden">
@@ -394,7 +377,6 @@
         </div>
     </section>
 
-    <!-- Comparativa de Factura -->
     <section id="factura" class="py-24 px-6 relative z-10 border-t border-gold/20 scroll-light-reveal">
         <div class="max-w-7xl mx-auto">
             
@@ -410,7 +392,6 @@
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
                 
-                <!-- Facturación Actual -->
                 <div class="red-glass-card rounded-3xl p-8 border border-red-500/30 space-y-6">
                     <div class="flex justify-between items-center border-b border-white/10 pb-4">
                         <h3 class="text-xl font-extrabold text-white uppercase tracking-wider font-sans">
@@ -474,7 +455,6 @@
                     </div>
                 </div>
 
-                <!-- Facturación con Argieder -->
                 <div class="green-glass-card rounded-3xl p-8 border border-emerald-500/50 space-y-6 relative overflow-hidden">
                     <div class="flex justify-between items-center border-b border-emerald-500/30 pb-4">
                         <h3 class="text-xl font-extrabold text-white uppercase tracking-wider font-sans">
@@ -543,7 +523,6 @@
         </div>
     </section>
 
-    <!-- Catálogo de Servicios -->
     <section id="servicios" class="py-24 px-6 relative z-10 scroll-light-reveal">
         <div class="max-w-7xl mx-auto">
             
@@ -717,7 +696,6 @@
         </div>
     </section>
 
-    <!-- Formulario de Contacto -->
     <section id="contacto" class="py-20 px-6 relative z-10 border-t border-gold/20 scroll-light-reveal">
         <div class="max-w-5xl mx-auto space-y-16">
 
@@ -733,7 +711,6 @@
                 </div>
 
                 <form id="contactForm" class="space-y-6">
-                    <!-- Configuración FormSubmit -->
                     <input type="hidden" name="_subject" value="Nueva solicitud desde la web de Argieder">
                     <input type="hidden" name="_captcha" value="false">
                     <input type="hidden" name="_template" value="table">
@@ -817,7 +794,6 @@
         <img src="financiacion.png" alt="Financiado por la Unión Europea - NextGenerationEU, Gobierno de España, Plan de Recuperación" class="max-h-16 md:max-h-20 w-auto object-contain">
     </div>
 
-    <!-- Footer -->
     <footer class="bg-[#1d1d1d] border-t border-gold/20 pt-16 pb-12 text-slate-400 text-xs relative z-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mb-12">
@@ -870,7 +846,6 @@
         </div>
     </footer>
 
-    <!-- Scripts -->
     <script>
         const canvas = document.getElementById('canvas-matrix');
         const ctx = canvas.getContext('2d');
